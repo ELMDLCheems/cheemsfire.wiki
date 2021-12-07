@@ -18,6 +18,12 @@
 😥 Si se aplica algo de lo anterior, entonces CheemsFire probablemente no será el mejor bot para su servidor, y debería considerar buscar en https://discord.bots.gg otro bot.
 
 # 📎 Agregar a CheemsFire a su servidor de discord
-⚠ Si no es dueño del server, asegúrese de tener permisos de este para agregar al bot. 
+>⚠ Si no es dueño del server, asegúrese de tener permisos de este para agregar al bot. 
 
-💎 ︰ Invítame: https://discord.com/oauth2/authorize?client_id=913941114447351828&scope=bot&permissions=8  
+💎 ︰ Invítame: https://discord.com/oauth2/authorize?client_id=913941114447351828&scope=bot&permissions=8
+
+# 💻 Verifique los permisos de CheemsFire 
+
+Para ciertas funcionalidades CheensFire necesita permisos de administración.
+
+![](https://cdn.discordapp.com/attachments/895489849426075700/917808515932905522/ezgif-2-894ced2526cb.gif)  
