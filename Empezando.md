@@ -26,4 +26,7 @@
 
 Para ciertas funcionalidades CheensFire necesita permisos de administración.
 
-![](https://cdn.discordapp.com/attachments/895489849426075700/917808515932905522/ezgif-2-894ced2526cb.gif)  
+![](https://cdn.discordapp.com/attachments/895489849426075700/917808515932905522/ezgif-2-894ced2526cb.gif)
+
+# ⚙ Configuración  
+¡El siguiente paso es configurar CheemsFire para su servidor! usa el comando `f/help`para ver una lista completa de los comandos del bot.
